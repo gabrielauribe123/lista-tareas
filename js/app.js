@@ -99,4 +99,42 @@ listaTareas.addEventListener("click", function(event) {
 
 });
 
+// Función para actualizar los contadores y el progreso
+function actualizarProgreso() {
 
+    const total = listaTareas.children.length;
+
+    const completadas = listaTareas.querySelectorAll(".completada").length;
+
+    const pendientes = total - completadas;
+
+    // Calcular el porcentaje
+    let resultado = 0;
+
+    if (total > 0) {
+        resultado = Math.round((completadas / total) * 100);
+    }
+
+    // Mostrar los contadores
+    contadores.textContent =
+        "Total: " + total +
+        " | Completadas: " + completadas +
+        " | Pendientes: " + pendientes;
+
+    // Actualizar la barra de progreso
+    barraProgreso.style.width = resultado + "%";
+
+    // Mostrar el porcentaje
+    porcentaje.textContent = resultado + " % completado";
+
+    // Mostrar mensaje cuando no hay tareas
+    if (total === 0) {
+        mensajeVacio.style.display = "block";
+    } else {
+        mensajeVacio.style.display = "none";
+    }
+
+}
+
+// Actualizar la aplicación al iniciar
+actualizarProgreso();
