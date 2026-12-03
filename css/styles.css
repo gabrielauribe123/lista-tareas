@@ -1,0 +1,151 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30px 15px;
+}
+
+.contenedor {
+    background-color: white;
+    max-width: 600px;
+    width: 100%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.progreso {
+    margin-bottom: 25px;
+}
+
+#contadores {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.barra {
+    width: 100%;
+    height: 15px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#barraProgreso {
+    width: 0%;
+    height: 100%;
+    background-color: #28a745;
+    transition: width 0.3s;
+}
+
+#porcentaje {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inputTarea {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f0c928;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #dfb914;
+}
+
+#mensajeError {
+    width: 100%;
+    color: red;
+    font-size: 14px;
+}
+
+#listaTareas {
+    list-style: none;
+}
+
+#listaTareas li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+}
+
+.texto-tarea {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.completada {
+    background-color: #d4edda !important;
+}
+
+.completada .texto-tarea {
+    text-decoration: line-through;
+    color: #666;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-eliminar:hover {
+    background-color: #bd2130;
+}
+
+#mensajeVacio {
+    text-align: center;
+    color: #777;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        padding: 15px;
+    }
+
+    .formulario {
+        flex-direction: column;
+    }
+
+    #inputTarea,
+    #btnAgregar {
+        width: 100%;
+    }
+}
