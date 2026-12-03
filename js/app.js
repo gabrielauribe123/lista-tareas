@@ -136,5 +136,4 @@ function actualizarProgreso() {
 
 }
 
-// Actualizar la aplicación al iniciar
-actualizarProgreso();
+
